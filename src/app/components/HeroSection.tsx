@@ -32,7 +32,7 @@ export function HeroSection() {
 
           {/* Image */}
           <div className="relative">
-            <div className="rounded-2xl overflow-hidden shadow-2xl">
+            <div className="rounded-2xl overflow-hidden border border-[#E8EDF4] shadow-[0_60px_180px_-30px_rgba(0,0,0,0.8),0_24px_60px_-18px_rgba(0,0,0,0.6)]">
               <ImageWithFallback
                 src="https://media.istockphoto.com/id/1159637659/photo/young-black-woman-driving-car-for-rideshare.webp?a=1&b=1&s=612x612&w=0&k=20&c=4OPhy6ZqTD3U-Syb72sA__baT6I1EE8roAc_7O-cnpI="
                 alt="Driving for an elderly patient"
