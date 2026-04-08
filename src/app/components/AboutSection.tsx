@@ -7,7 +7,7 @@ export function AboutSection() {
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Image */}
           <div className="relative order-2 md:order-1">
-            <div className="rounded-2xl overflow-hidden shadow-2xl">
+            <div className="rounded-2xl overflow-hidden border border-[#E8EDF4] shadow-[0_60px_180px_-30px_rgba(0,0,0,0.8),0_24px_60px_-18px_rgba(0,0,0,0.6)]">
               <ImageWithFallback
                 src="https://images.unsplash.com/photo-1764173039743-c5c503f1a408?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
                 alt="Senior getting a ride"
