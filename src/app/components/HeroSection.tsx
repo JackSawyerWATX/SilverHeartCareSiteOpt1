@@ -34,8 +34,8 @@ export function HeroSection() {
           <div className="relative">
             <div className="rounded-2xl overflow-hidden shadow-2xl">
               <ImageWithFallback
-                src="https://images.unsplash.com/photo-1765896387387-0538bc9f997e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwyfHxlbGRlcmx5JTIwY2FyZSUyMGNvbXBhc3Npb258ZW58MXx8fHwxNzc1NTg1MDA2fDA&ixlib=rb-4.1.0&q=80&w=1080"
-                alt="Nurse caring for elderly patient"
+                src="https://media.istockphoto.com/id/1159637659/photo/young-black-woman-driving-car-for-rideshare.webp?a=1&b=1&s=612x612&w=0&k=20&c=4OPhy6ZqTD3U-Syb72sA__baT6I1EE8roAc_7O-cnpI="
+                alt="Driving for an elderly patient"
                 className="w-full h-[500px] object-cover"
               />
             </div>

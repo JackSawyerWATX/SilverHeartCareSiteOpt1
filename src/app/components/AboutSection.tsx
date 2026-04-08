@@ -9,8 +9,8 @@ export function AboutSection() {
           <div className="relative order-2 md:order-1">
             <div className="rounded-2xl overflow-hidden shadow-2xl">
               <ImageWithFallback
-                src="https://images.unsplash.com/photo-1765896387398-1e1ae8d2eb85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwzfHxlbGRlcmx5JTIwY2FyZSUyMGNvbXBhc3Npb258ZW58MXx8fHwxNzc1NTg1MDA2fDA&ixlib=rb-4.1.0&q=80&w=1080"
-                alt="Two women talking comfortably"
+                src="https://images.unsplash.com/photo-1764173039743-c5c503f1a408?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Senior getting a ride"
                 className="w-full h-[500px] object-cover"
               />
             </div>
