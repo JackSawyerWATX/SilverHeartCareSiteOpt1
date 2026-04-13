@@ -54,7 +54,7 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <Phone className="w-5 h-5 mt-1 flex-shrink-0 text-[#7B92B5]" />
                 <div>
-                  <div className="text-gray-300">(555) 123-4567</div>
+                  <div className="text-gray-300">(281) 555-0156</div>
                 </div>
               </li>
               <li className="flex items-start gap-3">
@@ -66,7 +66,7 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 mt-1 flex-shrink-0 text-[#7B92B5]" />
                 <div>
-                  <div className="text-gray-300">123 Care Street<br />Your City, ST 12345</div>
+                  <div className="text-gray-300">123 Care Street<br />Sugar Land, TX 77478</div>
                 </div>
               </li>
             </ul>
